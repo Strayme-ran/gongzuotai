@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launch_bg">#F4F4F1</color>
+    <color name="ic_launcher_background">#3155D8</color>
+
+    <!-- 桌面小组件浅色配色。 -->
+    <color name="widget_bg">#FFFFFF</color>
+    <color name="widget_text">#1B1F27</color>
+    <color name="widget_text_secondary">#6B7280</color>
+    <color name="widget_accent">#3155D8</color>
+    <color name="widget_track">#E4E6EA</color>
+    <!-- 逾期 / 危险语义色，与 Flutter 端 danger 保持一致。 -->
+    <color name="widget_danger">#D93F3F</color>
+
+    <!-- 任务优先级色，与 Flutter 端 AppColors.low / medium / high 保持一致。 -->
+    <color name="priority_low">#7C889B</color>
+    <color name="priority_medium">#E39A2E</color>
+    <color name="priority_high">#D93F3F</color>
+</resources>

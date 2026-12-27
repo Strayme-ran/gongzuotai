@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 长按桌面图标弹出的静态快捷方式。 -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutId="new_task"
+        android:shortcutLongLabel="@string/shortcut_new_task_long"
+        android:shortcutShortLabel="@string/shortcut_new_task">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.local.gongzuotai.MainActivity"
+            android:targetPackage="com.local.gongzuotai">
+            <extra
+                android:name="gzt_shortcut"
+                android:value="new_task" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutId="habits"
+        android:shortcutLongLabel="@string/shortcut_habits_long"
+        android:shortcutShortLabel="@string/shortcut_habits">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.local.gongzuotai.MainActivity"
+            android:targetPackage="com.local.gongzuotai">
+            <extra
+                android:name="gzt_shortcut"
+                android:value="habits" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutId="review"
+        android:shortcutLongLabel="@string/shortcut_review_long"
+        android:shortcutShortLabel="@string/shortcut_review">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.local.gongzuotai.MainActivity"
+            android:targetPackage="com.local.gongzuotai">
+            <extra
+                android:name="gzt_shortcut"
+                android:value="review" />
+        </intent>
+    </shortcut>
+</shortcuts>

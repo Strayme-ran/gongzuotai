@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色模式下启动页背景，避免白屏闪一下。 -->
+    <color name="launch_bg">#16181D</color>
+
+    <!-- 桌面小组件深色配色，跟随系统深色模式。 -->
+    <color name="widget_bg">#1C1E22</color>
+    <color name="widget_text">#F2F4F8</color>
+    <color name="widget_text_secondary">#9AA1AC</color>
+    <color name="widget_accent">#93A8FF</color>
+    <color name="widget_track">#2C3037</color>
+    <!-- 深色下的危险色提亮一档，保证在深底上的可读性。 -->
+    <color name="widget_danger">#FF8A80</color>
+</resources>

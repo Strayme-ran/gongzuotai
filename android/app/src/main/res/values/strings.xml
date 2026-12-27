@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_new_task">新建任务</string>
+    <string name="shortcut_new_task_long">新建一个任务</string>
+    <string name="shortcut_habits">习惯打卡</string>
+    <string name="shortcut_habits_long">打开习惯打卡</string>
+    <string name="shortcut_review">每周复盘</string>
+    <string name="shortcut_review_long">查看每周复盘</string>
+</resources>
